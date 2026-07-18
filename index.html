@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marginalia — Books, chosen on purpose</title>
+  <meta name="description" content="A small independent bookshop. Browse the current shelf, save what catches your eye, and reserve for pickup.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="Marginalia, home">
+        <span class="logo-mark" aria-hidden="true">M</span>
+        Marginalia
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li><a href="#shelf">Shelf</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+        <button class="saved-pill" id="savedPill" aria-live="polite">
+          <span aria-hidden="true">♡</span>
+          <span id="savedCount">0</span> saved
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Greater Lucknow &middot; Open Tue&ndash;Sun</p>
+        <h1>Books, chosen on&nbsp;purpose.</h1>
+        <p class="hero-lede">No bestseller wall, no algorithm. Just a small shelf,
+          re-stocked every week, picked by people who read the whole thing first.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shelf">Browse the shelf</a>
+          <a class="btn btn-ghost" href="#visit">Plan a visit</a>
+        </div>
+      </div>
+      <div class="hero-shelf" aria-hidden="true">
+        <div class="spine spine-1"></div>
+        <div class="spine spine-2"></div>
+        <div class="spine spine-3"></div>
+        <div class="spine spine-4"></div>
+        <div class="spine spine-5"></div>
+        <div class="spine spine-6"></div>
+      </div>
+    </section>
+
+    <section class="shelf-section" id="shelf" aria-labelledby="shelf-heading">
+      <div class="shelf-layout">
+
+        <aside class="filters" aria-label="Filter books by genre">
+          <h2 id="shelf-heading">This week's shelf</h2>
+          <p class="filters-hint">Filter by section</p>
+          <div class="filter-group" role="group" aria-label="Genre filters">
+            <button class="filter-btn is-active" data-genre="all" aria-pressed="true">All</button>
+            <button class="filter-btn" data-genre="fiction" aria-pressed="false">Fiction</button>
+            <button class="filter-btn" data-genre="poetry" aria-pressed="false">Poetry</button>
+            <button class="filter-btn" data-genre="design" aria-pressed="false">Design</button>
+            <button class="filter-btn" data-genre="nonfiction" aria-pressed="false">Nonfiction</button>
+          </div>
+        </aside>
+
+        <div class="book-grid" id="bookGrid">
+
+          <article class="book-card" data-genre="fiction">
+            <div class="cover cover-a" aria-hidden="true"><span>The Salt Path</span></div>
+            <div class="book-info">
+              <h3>The Long Coast</h3>
+              <p class="book-author">Nadia Okafor</p>
+              <p class="book-price">₹450</p>
+              <button class="save-btn" aria-pressed="false" data-title="The Long Coast">
+                <span class="save-icon" aria-hidden="true">♡</span> Save
+              </button>
+            </div>
+          </article>
+
+          <article class="book-card" data-genre="poetry">
+            <div class="cover cover-b" aria-hidden="true"><span>Ordinary Weather</span></div>
+            <div class="book-info">
+              <h3>Ordinary Weather</h3>
+              <p class="book-author">Priya Menon</p>
+              <p class="book-price">₹320</p>
+              <button class="save-btn" aria-pressed="false" data-title="Ordinary Weather">
+                <span class="save-icon" aria-hidden="true">♡</span> Save
+              </button>
+            </div>
+          </article>
+
+          <article class="book-card" data-genre="design">
+            <div class="cover cover-c" aria-hidden="true"><span>Grid &amp; Grain</span></div>
+            <div class="book-info">
+              <h3>Grid &amp; Grain</h3>
+              <p class="book-author">Tomas Reyes</p>
+              <p class="book-price">₹690</p>
+              <button class="save-btn" aria-pressed="false" data-title="Grid & Grain">
+                <span class="save-icon" aria-hidden="true">♡</span> Save
+              </button>
+            </div>
+          </article>
+
+          <article class="book-card" data-genre="nonfiction">
+            <div class="cover cover-d" aria-hidden="true"><span>Slow Rivers</span></div>
+            <div class="book-info">
+              <h3>Slow Rivers</h3>
+              <p class="book-author">Ken Ibarra</p>
+              <p class="book-price">₹540</p>
+              <button class="save-btn" aria-pressed="false" data-title="Slow Rivers">
+                <span class="save-icon" aria-hidden="true">♡</span> Save
+              </button>
+            </div>
+          </article>
+
+          <article class="book-card" data-genre="fiction">
+            <div class="cover cover-e" aria-hidden="true"><span>Nine Doors</span></div>
+            <div class="book-info">
+              <h3>Nine Doors</h3>
+              <p class="book-author">Lin Zhao</p>
+              <p class="book-price">₹410</p>
+              <button class="save-btn" aria-pressed="false" data-title="Nine Doors">
+                <span class="save-icon" aria-hidden="true">♡</span> Save
+              </button>
+            </div>
+          </article>
+
+          <article class="book-card" data-genre="poetry">
+            <div class="cover cover-f" aria-hidden="true"><span>Small Hours</span></div>
+            <div class="book-info">
+              <h3>Small Hours</h3>
+              <p class="book-author">Amara Diop</p>
+              <p class="book-price">₹275</p>
+              <button class="save-btn" aria-pressed="false" data-title="Small Hours">
+                <span class="save-icon" aria-hidden="true">♡</span> Save
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="empty-state" id="emptyState" hidden>Nothing on the shelf for this section yet — check back next week.</p>
+
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>Why one shelf, not ten thousand</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Read first</h3>
+          <p>Every title on the shelf has been read cover to cover by someone who works here.</p>
+        </div>
+        <div class="about-card">
+          <h3>Rotated weekly</h3>
+          <p>Six new books in, six out. The shelf is small enough to actually get to know.</p>
+        </div>
+        <div class="about-card">
+          <h3>Reserved, not shipped</h3>
+          <p>Save a title and pick it up when you're passing by. No boxes, no packaging waste.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="visit">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-logo">Marginalia</p>
+        <p>Greater Lucknow, India</p>
+      </div>
+      <div>
+        <p><a href="tel:+918933006408">+91 89330 06408</a></p>
+        <p><a href="mailto:decodelabs.tech@gmail.com">decodelabs.tech@gmail.com</a></p>
+      </div>
+      <div>
+        <p>Tue&ndash;Sun, 11am&ndash;7pm</p>
+        <p>Closed Mondays</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
